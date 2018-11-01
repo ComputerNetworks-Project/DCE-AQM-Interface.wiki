@@ -1,0 +1,24 @@
+# Implementing an AQM Interface in ns3-DCE
+
+### Team Members:
+* Adwaith Gautham
+* Mahir Jain
+* Suraj Singh
+
+### Mentors
+* Prof. Mohit P. Tahiliani
+* Sourabh Jain
+* Apoorva Bhargava
+* Leslie Monis
+
+### Aim
+The aim of this project is to create an interface for tweaking **Active Queue Management (AQM)** parameters in ns3-DCE.
+
+To get started with DCE, one can refer to the official manual available [here](https://www.nsnam.org/docs/dce/manual/html/getting-started.html)
+
+Wiki Structure:  
+We have created the following pages for reference
++ Home
++ Tasks Completed
++ Important Resources
+
