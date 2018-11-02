@@ -19,6 +19,6 @@ To get started with DCE, one can refer to the official manual available [here](h
 Wiki Structure:  
 We have created the following pages for reference
 + Home
-+ Timeline of Progress
++ Timeline and Progress
 + Important Resources
 
