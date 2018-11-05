@@ -19,6 +19,9 @@ To get started with DCE, one can refer to the official manual available [here](h
 Wiki Structure:  
 We have created the following pages for reference
 + Home
-+ Timeline and Progress
-+ Important Resources
++ [Filesystem of a DCE node](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/File-System-of-a-dce-node)
++ [Timeline and Progress](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Timeline-and-Progress)
++ [ping and dce!](https://gist.github.com/suraj44/f48cbf6a5545799d2003d7865e2e1bfd)
++ [iperf and dce!](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/iperf-and-dce!)
++ [Important Resources](#)
 
