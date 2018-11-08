@@ -23,6 +23,6 @@ We have created the following pages for reference
 + [Project Timeline](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Timeline-and-Progress)
 + [ping and dce!](https://gist.github.com/suraj44/f48cbf6a5545799d2003d7865e2e1bfd)
 + [iperf and dce!](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/iperf-and-dce!)
-+ [Important Resources](#)
-+ [Progress in getting tc command to work](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Progress-in-getting-the-tc-command-to-work)
++ [Enabling and Disabling features in liblinux.so](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Enabling-and-Disabling-features-in-liblinux.so)
++ [The tc command approach](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/The-tc-command-approach)
 
