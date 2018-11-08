@@ -29,7 +29,7 @@ void RunIp (Ptr<Node> node, Time at, std::string str)
 #endif
 }
 ```
-Hence, we created our own such function, in 'dce-ping.cc' as follows:
+Hence, we created our own such function, in `linux-stack-helper.cc` as follows:
 ```
 void RunTc (Ptr<Node> node, Time at, std::string str)
 {
