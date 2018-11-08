@@ -20,7 +20,7 @@ Wiki Structure:
 We have created the following pages for reference
 + Home
 + [Filesystem of a DCE node](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/File-System-of-a-dce-node)
-+ [Project Timeline](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Timeline-and-Progress)
++ [Project Timeline](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Project-Timeline)
 + [ping and dce!](https://gist.github.com/suraj44/f48cbf6a5545799d2003d7865e2e1bfd)
 + [iperf and dce!](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/iperf-and-dce!)
 + [Enabling and Disabling features in liblinux.so](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Enabling-and-Disabling-features-in-liblinux.so)
