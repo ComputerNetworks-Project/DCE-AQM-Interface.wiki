@@ -36,3 +36,6 @@ This page enlists the results of various discussions held by the team members an
 10. After clarifications with the mentors, a better understanding of the bridge between Linux network stack and ns3 stack was developed. The learnings from this discussion:
     + Traced back functions from sysctl implementation to find a ScheduleTaskTrampoline() method. This finally led us to an 'event->invoke()' blocking call.
     + After skimming through the SimImported and SimExported structures and understood that the structures are used to send parameters to the Linux stack, where the output is computed and returned to ns3. This gave us the most clarity thus far on the bridging of the 2 network stacks.
+
+### November 2018
+We made progress on an entirely new approach, for which the wiki page can be found [here](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/The-tc-command-approach).
