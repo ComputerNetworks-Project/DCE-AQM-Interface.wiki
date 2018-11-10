@@ -63,6 +63,8 @@ After encountering such errors, we came across [this resource](https://www.googl
 
 After enabling the features as well as adding some features to the .config file, we rebuilt the **liblinux.so** shared object, and sure enough were given prompts to confirm enabling of the features after running the `make library ARCH=lib` command.
 
+After completing the aforementioned steps, the command ``` qdisc add dev sim0 root handle 1: htb default 20 ```. But no other command worked. Since all this command does is that it says for a particular class of packets, used the ```htb``` AQM, but one still needs to add this as a filter which was not working. 
+
 However, after discussion with our mentors, we realised that the filesystem of a dce node is very very limited as compared to that of a device using the actual linux stack. 
 
 We ran the `strace tc qdisc show` to observe what all folders were being accessed and learnt that there were accesses being made to the **/proc/net/pshed** file. Many of the folders being accessed were not present in the dce node virtual filesystem, thus resulting in missing directory and file errors.
