@@ -63,7 +63,7 @@ After encountering such errors, we came across [this resource](https://www.googl
 
 After enabling the features as well as adding some features to the .config file, we rebuilt the **liblinux.so** shared object, and sure enough were given prompts to confirm enabling of the features after running the `make library ARCH=lib` command.
 
-After completing the aforementioned steps, the command ``` qdisc add dev sim0 root handle 1: htb default 20 ```. But no other command worked. Since all this command does is that it says for a particular class of packets, used the ```htb``` (Hierarchical Token Bucket ) Qdisc based on the TOS (Type of Service) bits of a packet, but one still needs to add this as a filter which was not working. 
+After completing the aforementioned steps, the command ``` qdisc add dev sim0 root handle 1: htb default 20 ```. But no other command worked. Since all this command does is that it says for a particular class of packets, used the ```htb``` (Hierarchical Token Bucket ) Qdisc based on the TOS (Type of Service) bits of a packet, but one still needs to add this as a filter (such as u32 or flow) which was not working. 
 
 However, after discussion with our mentors, we realised that the filesystem of a dce node is very very limited as compared to that of a device using the actual linux stack. 
 
