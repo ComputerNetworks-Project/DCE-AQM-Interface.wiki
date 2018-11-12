@@ -57,18 +57,18 @@ The plan was for us to:
 #### Results of the approach thus far
 
 There were several issues that we encountered initially:
-+ On trying to execute `qdisc add dev sim0 root handle 1: htb default 20`, we ran into an `RTLINK: Operation not supported` error. This was discovered by running `cat stderr` in the log folder of one of the nodes.
-+ We then ran the most basic tc command: `tc qdisc show`, and ran into an `RTLINK: No file/directory` error.
++ On trying to execute `qdisc add dev sim0 root handle 1: htb default 20`, we ran into an `RTNETLINK answers: Operation not supported` error. This was discovered by running `cat stderr` in the log folder of one of the nodes.
++ We then ran the most basic tc command: `tc qdisc show`, and ran into an `RTNETLINK answers: No file or directory` error.
 
 After encountering such errors, we came across [this resource](https://www.google.com/url?q=https://superuser.com/questions/232807/iproute2-not-functioning-rtnetlink-answers-operation-not-supported&sa=D&source=hangouts&ust=1541770485449000&usg=AFQjCNHIcr7IMMrgJ0jpjZZCBBoH7LnarA) and found that certain parameters required for AQM Scheduling had not been enabled in the .config file. We have created a separate article detailing the enabling and disabling of such features, that can be found [here](https://github.com/ComputerNetworks-Project/DCE-AQM-Interface/wiki/Enabling-and-Disabling-features-in-liblinux.so).
 
 After enabling the features as well as adding some features to the .config file, we rebuilt the **liblinux.so** shared object, and sure enough were given prompts to confirm enabling of the features after running the `make library ARCH=lib` command.
 
-After completing the aforementioned steps, the command ``` qdisc add dev sim0 root handle 1: htb default 20 ```. But no other command worked. Since all this command does is that it says for a particular class of packets, used the ```htb``` (Hierarchical Token Bucket ) Qdisc based on the TOS (Type of Service) bits of a packet, but one still needs to add this as a filter (such as u32 or flow) which was not working. 
+After completing the aforementioned steps, the command ``` qdisc add dev sim0 root handle 1: htb default 20 ```. But no other command worked. Since all this command does is that it says for a particular class of packets, used the ```htb``` (Hierarchical Token Bucket) Qdisc based on the TOS (Type of Service) bits of a packet, but one still needs to add this as a filter (such as u32 or flow) which was not working. 
 
 However, after discussion with our mentors, we realised that the filesystem of a dce node is very very limited as compared to that of a device using the actual linux stack. 
 
-We ran the `strace tc qdisc show` to observe what all folders were being accessed and learnt that there were accesses being made to the **/proc/net/pshed** file. Many of the folders being accessed were not present in the dce node virtual filesystem, thus resulting in missing directory and file errors.
+We ran the `strace tc qdisc show` to observe what all folders were being accessed and learnt that there were accesses being made to the **/proc/net/psched** file. Many of the folders being accessed were not present in the dce node virtual filesystem, thus resulting in missing directory and file errors.
 
 In order to verify that we were on the right track, we manually copied the required folders to the filesystem of the dce node and saw that the command was indeed working. This only confirmed the fact that the approach could produce results as it belonged to the iproute2 package which also had the ip command that was successfully running using a similar approach.
 
